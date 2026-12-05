@@ -177,7 +177,7 @@
 
   function watch(el) { if (el) io.observe(el); }
 
-  $(".section__head, .data__copy, .footer__inner").forEach((el) => {
+  $$(".section__head, .data__copy, .footer__inner").forEach((el) => {
     el.classList.add("reveal");
     watch(el);
   });

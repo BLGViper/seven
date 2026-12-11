@@ -198,25 +198,24 @@ input{ font: inherit; }
 }
 .nav__links a:hover{ color: var(--green); background: rgba(30,92,68,.06); }
 
-/* GitHub 仓库按钮：白底、细描边、圆角矩形，只有文字与箭头 */
+/* GitHub 仓库按钮：白底、细描边、圆角矩形，图标 + 文字 + 箭头 */
 .nav__repo{
-  display: inline-flex; align-items: center; gap: 4px;
+  display: inline-flex; align-items: center; gap: 8px;
   height: 40px; padding: 0 22px;
-  border: 1px solid #e3e6e3; border-radius: 12px;
+  border: 1px solid var(--line); border-radius: 12px;
   background: #fff;
   font-size: 15px; color: #1f2a24; letter-spacing: .01em;
   white-space: nowrap;
   box-shadow: 0 1px 2px rgba(21,38,30,.03);
   transition: border-color .22s, box-shadow .22s, color .22s;
 }
-/* 图片里没有 GitHub 图标，隐藏之 */
-.nav__repo > svg:first-child{ display: none; }
+.nav__repo > svg:not(.nav__repo-arrow){ flex: none; width: 17px; height: 17px; }
 .nav__repo-arrow{
-  width: 14px; height: 14px; opacity: 1;
+  flex: none; width: 14px; height: 14px; opacity: 1;
   transition: transform .22s var(--ease);
 }
 .nav__repo:hover{
-  border-color: #c8d2cb; box-shadow: 0 2px 8px rgba(21,38,30,.08);
+  border-color: var(--paper-3); box-shadow: 0 2px 8px rgba(21,38,30,.08);
 }
 .nav__repo:hover .nav__repo-arrow{ transform: translate(2px, -2px); }
 
